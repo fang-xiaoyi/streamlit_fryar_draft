@@ -92,7 +92,19 @@
       "snapshot_id": "2026-11-01",
       "source_url": "https://www.usda.gov/oce/commodity/wasde/wasde1126.pdf",
       "validation_status": "passed"
+    },
+    {
+      "commodity": "corn",
+      "parser_version": "usda-refresh-1.0",
+      "raw_sha256": "3932aeb47768c2e224a95c10dc5957e1896acefb453f7ffaf1128cc0702f9869",
+      "release_date": "2026-12-01",
+      "release_label": "Corn December 2026",
+      "retrieved_at": "2026-12-11T11:43:38.057067+00:00",
+      "revision": null,
+      "snapshot_id": "2026-12-01",
+      "source_url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+      "validation_status": "passed"
     }
   ],
-  "updated_at": "2026-11-11T02:08:30.697018+00:00"
+  "updated_at": "2026-12-11T11:43:38.057789+00:00"
 }
